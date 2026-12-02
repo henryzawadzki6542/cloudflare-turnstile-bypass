@@ -201,3 +201,7 @@ Message me on Telegram and I'll share the details:
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+## Finding the sitekey on a saved page
+
+`examples/find_sitekey.py` scans a page you already have and prints each sitekey with the attribute it matched.
